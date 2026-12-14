@@ -15,7 +15,8 @@ Most of what's here started as a small annoyance in my own workflow, got a one-p
 | Project | What it is |
 | --- | --- |
 | **[Vaani Mk1](https://github.com/Srivar-Burla/Vaani-Mk1)** | A hands-free, multilingual voice assistant for Indian languages. Tap your earbud, speak in any of 22 languages (switching mid-conversation is fine), and hear the answer back. Uses live web search when needed and can take actions through function calling, like logging an expense by voice. Built on Sarvam's speech and translation stack with an LLM reasoning layer. Comes with a [product doc](https://github.com/Srivar-Burla/Vaani-Mk1/blob/main/PRODUCT.md) and a [build log](https://github.com/Srivar-Burla/Vaani-Mk1/blob/main/BUILDLOG.md) of every bug and decision. |
-| **[Vaani Auto](https://srivar-burla.github.io/Vaani-Auto/)** | A product and architecture design for an offline-first, in-car voice assistant. About 90% of requests are handled on the car's own chip, responses come back in about a second, and the LLM is kept strictly outside the safety-critical loop. A design exercise in edge vs cloud routing, latency budgets and trust. |
+| **[Vaani Auto prototype](https://github.com/Srivar-Burla/Vaani_Auto_Prototype)** | An offline voice assistant for motorcycle riders that runs entirely on an Android phone: on-device Whisper speech recognition, retrieval over the bike's owner's manual, and Gemma reasoning via LiteRT-LM, with no cloud calls at all. Built to answer one question: does a good voice assistant have to depend on the cloud? |
+| **[Vaani Auto design](https://srivar-burla.github.io/Vaani-Auto/)** | A product and architecture design for an in-car version: about 90% of requests handled on the car's own chip, about one-second responses, and the LLM kept strictly outside the safety-critical loop. A design exercise in edge vs cloud routing, latency budgets and trust. |
 
 ### Tools for working with AI
 
@@ -32,6 +33,7 @@ Most of what's here started as a small annoyance in my own workflow, got a one-p
 | Project | What it is |
 | --- | --- |
 | **[Personal Expense Tracker](https://github.com/Srivar-Burla/personal-expense-tracker)** | The first thing I built from scratch to learn backend development properly: a FastAPI and PostgreSQL REST API, written line by line. Vaani now logs expenses into it by voice. |
+| **[Net Worth Tracker](https://github.com/Srivar-Burla/personal-networth-tracker)** | A local dashboard that pulls stocks, mutual funds, gold and cash from several brokers into one live net-worth view, with CSV imports and a one-key privacy blur for screen sharing. |
 
 ---
 
@@ -48,7 +50,7 @@ On-device and hybrid edge-cloud AI · voice interfaces for the next billion user
 
 ## 🧰 Stack I reach for
 
-Python · FastAPI · PostgreSQL · JavaScript · Swift · C# · LLM APIs, function calling and MCP · Sarvam speech and translation models · Claude Code
+Python · FastAPI · PostgreSQL · JavaScript · Kotlin · Swift · C# · on-device LLMs (Gemma, LiteRT-LM) · LLM APIs, function calling and MCP · Sarvam speech and translation models · Claude Code
 
 ---
 
