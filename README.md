@@ -31,7 +31,7 @@ Most of what's here started as a small annoyance in my own workflow, got a one-p
 
 | Project | What it is |
 | --- | --- |
-| **[Personal Expense Tracker](https://github.com/Srivar-Burla/personal-finance-tracker)** | The first thing I built from scratch to learn backend development properly: a FastAPI and PostgreSQL REST API, written line by line. Vaani now logs expenses into it by voice. |
+| **[Personal Expense Tracker](https://github.com/Srivar-Burla/personal-expense-tracker)** | The first thing I built from scratch to learn backend development properly: a FastAPI and PostgreSQL REST API, written line by line. Vaani now logs expenses into it by voice. |
 
 ---
 
