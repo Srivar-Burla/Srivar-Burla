@@ -1,6 +1,6 @@
 # Hi, I'm Srivar
 
-Product Manager at [Sarvam AI](https://www.sarvam.ai), working on edge AI and voice-first devices like the Kaze AI glasses.
+Product Manager at [Sarvam AI](https://www.sarvam.ai), working on edge AI and voice-first devices like Sarvam's smart glasses.
 
 Outside work I build small tools, mostly with AI coding agents, to stay close to how these products actually get made.
 
