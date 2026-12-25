@@ -6,7 +6,7 @@ Outside work I build small tools, mostly with AI coding agents, to stay close to
 
 ## Projects
 
-- [Switchboard](https://github.com/Srivar-Burla/Switchboard): an MCP connector for using work and personal accounts side by side in Claude.
+- [Switchboard](https://github.com/Srivar-Burla/Switchboard): an MCP connector for using multiple accounts of a connector type simultaneously
 - [Clearflow](https://github.com/Srivar-Burla/Clearflow): cleaner Mermaid diagrams, with an offline editor.
 - [SnapNote](https://github.com/Srivar-Burla/SnapNote): a screenshot and markup tool for sharing context with AI chats.
 - [DeckDrop](https://github.com/Srivar-Burla/DeckDrop): converts HTML slides to PowerPoint.
